@@ -13,6 +13,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+model-routing: false
 network:
   allowed: [copilot, github.blog, github.com, awesome-copilot.github.com]
 tools:
